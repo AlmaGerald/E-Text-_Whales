@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Whales: Giants of the Ocean</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 20px; /* ✅ Applies to whole page */
+  background-image: url("water.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* 🐋 ANIMATED WHALE HEADER */
+.whale-animation {
+  position: relative;
+  height: 120px;
+  overflow: hidden;
+}
+
+.whale {
+  position: absolute;
+  top: 20px;
+  left: -150px;
+  width: 120px;
+  animation: swim 10s linear infinite;
+}
+
+@keyframes swim {
+  0% { left: -150px; transform: translateY(0px); }
+  50% { transform: translateY(15px); }
+  100% { left: 110%; transform: translateY(0px); }
+}
+
+/* 🧾 MAIN BOX */
+.container {
+  border: 6px double navy;
+  background-color: rgba(255, 255, 255, 0.88);
+  margin: 30px;
+  padding: 25px;
+  border-radius: 15px;
+}
+
+/* 🌈 HEADINGS */
+h1 {
+  color: #006994;
+  text-align: center;
+  font-size: 32px;
+}
+
+h2 {
+  color: #0099cc;
+  font-size: 24px;
+}
+
+/* 📖 TEXT */
+p {
+  text-align: justify;
+  line-height: 1.8;
+  /* ❌ REMOVED font-size:16px */
+}
+
+/* 📌 LIST */
+ul {
+  line-height: 1.8;
+  font-size: 20px; /* ✅ Matches body */
+}
+
+ul li a {
+  text-decoration: none;
+  color: #0077aa;
+  font-weight: bold;
+}
+
+ul li a:hover {
+  text-decoration: underline;
+}
+
+/* 🐋 SECTION LAYOUT */
+.whale-section {
+  display: flex;
+  gap: 20px;
+}
+
+.whale-text {
+  flex: 1;
+}
+
+.whale-image {
+  flex: 1;
+}
+
+.whale-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* 🔘 BUTTON */
+a.button {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 22px;
+  background-color: #0099cc;
+  color: white;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 18px;
+}
+
+a.button:hover {
+  background-color: #0077aa;
+}
+
+/* 📱 MOBILE */
+@media (max-width: 768px) {
+  .whale-section {
+    flex-direction: column;
+  }
+
+  .whale-image img {
+    height: auto;
+  }
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="whale-animation">
+  <img class="whale" src="whale2.png" alt="Swimming Whale">
+</div>
+
+<div class="container">
+
+<h1>🐋 Whales: Giants of the Ocean 🌊</h1>
+
+<h2>🌊 Welcome to the World of Whales</h2>
+<p>
+Welcome to the amazing world of whales! Whales are some of the largest animals on Earth and live in deep oceans across the world. In this website, you will learn about how whales live, move, breathe, and communicate.
+</p>
+
+<h2>🐋 Meet the Whales</h2>
+
+<div class="whale-section">
+
+  <div class="whale-text">
+    <p>
+      Whales are huge marine mammals. Even though they live in water, they breathe air using lungs and feed their babies milk.
+    </p>
+
+    <p>
+      They travel long distances across oceans during migration and are found in both warm and cold waters.
+    </p>
+
+    <p>
+      Some whales are filter feeders like the blue whale, while others are active hunters.
+    </p>
+
+    <p>
+      Whales play an important role in keeping the ocean ecosystem balanced.
+    </p>
+  </div>
+
+  <div class="whale-image">
+    <img src="whale.jpg" alt="Whale in ocean">
+  </div>
+
+</div>
+
+<h2>🌍 Dive In: What You’ll Discover</h2>
+
+<ul>
+  <li><a href="TypesOfWhales.html">Types of whales</a></li>
+  <li>What whales eat</li>
+  <li>How whales breathe</li>
+  <li>How whales communicate</li>
+  <li>Whale migration</li>
+  <li>Protecting whales</li>
+</ul>
+
+<a class="button" href="TypesOfWhales.html">
+Next Page →
+</a>
+
+</div>
+
+</body>
+</html>

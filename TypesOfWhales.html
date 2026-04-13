@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Types of Whales</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 20px; /* ✅ MAIN FIX */
+  background-image: url("water.jpg");
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+/* MAIN BOX */
+.container {
+  max-width: 1050px;
+  margin: 25px auto;
+  padding: 25px;
+  background: rgba(255,255,255,0.95);
+  border: 3px solid #004c66;
+  border-radius: 12px;
+}
+
+/* HEADINGS */
+h1 {
+  text-align: center;
+  color: #006994;
+  font-size: 32px;
+}
+
+h2 {
+  color: #0077aa;
+  margin-top: 35px;
+  font-size: 26px;
+}
+
+/* WIKI STYLE FLEX BOX */
+.whale-box {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 15px;
+}
+
+/* IMAGE */
+.whale-image {
+  flex: 1;
+}
+
+.whale-image img {
+  width: 100%;
+  max-width: 220px;
+  height: auto;
+  border-radius: 8px;
+}
+
+.caption {
+  font-size: 16px; /* ✅ was too small before */
+  color: #555;
+  text-align: center;
+  margin-top: 5px;
+}
+
+/* TEXT */
+.whale-text {
+  flex: 2;
+  text-align: justify;
+  line-height: 1.8; /* ✅ better readability */
+}
+
+/* BUTTON */
+.fact-btn {
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: #0099cc;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px; /* ✅ bigger button text */
+}
+
+.fact-btn:hover {
+  background: #0077aa;
+}
+
+/* FACT BOX */
+.facts {
+  display: none;
+  margin-top: 10px;
+  padding: 12px;
+  background: #eaf6ff;
+  border-radius: 6px;
+  font-size: 18px;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .whale-box {
+    flex-direction: column;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🐋 Types of whales 🌊</h1>
+
+<script>
+function toggleFacts(id, soundId) {
+  var box = document.getElementById(id);
+  var audio = document.getElementById(soundId);
+
+  if (box.style.display === "block") {
+    box.style.display = "none";
+  } else {
+    box.style.display = "block";
+    audio.play();
+  }
+}
+</script>
+
+<!-- AUDIO FILES -->
+<audio id="blueSound">
+  <source src="WhaleSound.mp3">
+</audio>
+
+<audio id="humpbackSound">
+  <source src="humpbacksong.mp3">
+</audio>
+
+<audio id="orcaSound">
+  <source src="orcasound.mp3">
+</audio>
+
+<!-- BLUE WHALE -->
+<h2>🐋 Blue Whale</h2>
+
+<div class="whale-box">
+
+  <div class="whale-text">
+    <p>
+      The blue whale is the largest animal on Earth. It can grow up to 30 metres long and weigh as much as 180 tons.
+      It eats tiny sea animals called krill and consumes thousands every day.
+    </p>
+
+    <p>
+      Blue whales are found in oceans all over the world and migrate long distances between feeding and breeding areas.
+      Despite their size, they are gentle animals and pose no threat to humans.
+    </p>
+
+    <button class="fact-btn" onclick="toggleFacts('blueFacts','blueSound')">
+      🌊 Unlock Blue Whale Secrets
+    </button>
+
+    <div class="facts" id="blueFacts">
+      <p>✔ Its tongue can weigh as much as an elephant.</p>
+      <p>✔ Its heart is as big as a small car.</p>
+      <p>✔ The sound of its call can travel hundreds of kilometres underwater.</p>
+    </div>
+  </div>
+
+  <div class="whale-image">
+    <img src="bluewhale.jpg">
+    <div class="caption">Blue Whale</div>
+  </div>
+
+</div>
+
+<!-- HUMPBACK -->
+<h2>🐋 Humpback Whale</h2>
+
+<div class="whale-box">
+
+  <div class="whale-text">
+    <p>
+      Humpback whales are famous for their beautiful songs and dramatic jumps out of the water.
+      They are very social and often travel in groups.
+    </p>
+
+    <p>
+      They feed by creating bubble nets to trap fish, which is one of the most intelligent hunting methods in the ocean.
+    </p>
+
+    <button class="fact-btn" onclick="toggleFacts('humpFacts','humpbackSound')">
+      🎵 Unlock Amazing Humpback Facts
+    </button>
+
+    <div class="facts" id="humpFacts">
+      <p>✔ Their songs can last up to 20 minutes and repeat for hours.</p>
+      <p>✔ They migrate thousands of kilometres every year.</p>
+      <p>✔ Each whale has a unique tail pattern like a fingerprint.</p>
+    </div>
+  </div>
+
+  <div class="whale-image">
+    <img src="humpback.jpg">
+    <div class="caption">Humpback Whale</div>
+  </div>
+
+</div>
+
+<!-- ORCA -->
+<h2>🐋 Orca (Killer Whale)</h2>
+
+<div class="whale-box">
+
+  <div class="whale-text">
+    <p>
+      Orcas are not actually whales — they are the largest members of the dolphin family.
+      They are powerful, intelligent, and highly social hunters.
+    </p>
+
+    <p>
+      They live in family groups called pods and work together while hunting fish, seals, and even larger animals.
+    </p>
+
+    <button class="fact-btn" onclick="toggleFacts('orcaFacts','orcaSound')">
+      ⚡ Reveal Orca Intelligence Facts
+    </button>
+
+    <div class="facts" id="orcaFacts">
+      <p>✔ They can swim up to 50 km/h.</p>
+      <p>✔ Each pod has its own unique communication system.</p>
+      <p>✔ They are at the top of the ocean food chain.</p>
+    </div>
+  </div>
+
+  <div class="whale-image">
+    <img src="orca.jpg">
+    <div class="caption">Orca</div>
+  </div>
+
+</div>
+
+</div>
+
+<!-- NAVIGATION BUTTONS -->
+<div style="
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  margin:40px 0;
+">
+
+  <a href="index.html">
+    <button style="
+      padding:12px 18px;
+      background:#004c66;
+      color:white;
+      border:none;
+      border-radius:6px;
+      cursor:pointer;
+      font-size:18px;">
+      ⬅ Back to Home
+    </button>
+  </a>
+
+  <a href="whalediet.html">
+    <button style="
+      padding:12px 18px;
+      background:#0099cc;
+      color:white;
+      border:none;
+      border-radius:6px;
+      cursor:pointer;
+      font-size:18px;">
+      Next ➡ Whale Diet
+    </button>
+  </a>
+
+</div>
+
+</body>
+</html>

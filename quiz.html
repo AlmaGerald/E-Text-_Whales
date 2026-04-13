@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Whale Quiz Challenge</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f0fbff;
+    font-size: 20px;
+}
+
+.container{
+    width: 85%;
+    margin: auto;
+    padding: 20px;
+}
+
+h1{
+    text-align: center;
+    color: #006994;
+}
+
+.question{
+    background: white;
+    padding: 15px;
+    margin: 20px 0;
+    border-radius: 10px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+}
+
+button{
+    margin: 5px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    background: #0099cc;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover{
+    background: #0077aa;
+}
+
+/* NAV BUTTON */
+.home-btn{
+    display: block;
+    width: fit-content;
+    margin: 30px auto;
+    padding: 12px 18px;
+    background: #004c66;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.home-btn:hover{
+    background: #003344;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🐋 Whale Quiz Challenge 🌊</h1>
+<p>Choose the correct answer and test your whale knowledge!</p>
+
+<!-- SOUNDS -->
+<audio id="correctSound">
+    <source src="correct.mp3" type="audio/mpeg">
+</audio>
+
+<audio id="wrongSound">
+    <source src="wrong.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+function checkAnswer(isCorrect){
+    if(isCorrect){
+        document.getElementById("correctSound").play();
+    } else {
+        document.getElementById("wrongSound").play();
+    }
+}
+</script>
+
+<!-- QUESTION 1 -->
+<div class="question">
+<p><b>1. What type of animal is a whale?</b></p>
+<button onclick="checkAnswer(false)">Fish</button>
+<button onclick="checkAnswer(true)">Mammal</button>
+<button onclick="checkAnswer(false)">Reptile</button>
+</div>
+
+<!-- QUESTION 2 -->
+<div class="question">
+<p><b>2. Which is the largest whale?</b></p>
+<button onclick="checkAnswer(true)">Blue Whale</button>
+<button onclick="checkAnswer(false)">Orca</button>
+<button onclick="checkAnswer(false)">Humpback Whale</button>
+</div>
+
+<!-- QUESTION 3 -->
+<div class="question">
+<p><b>3. How do whales breathe?</b></p>
+<button onclick="checkAnswer(false)">Gills</button>
+<button onclick="checkAnswer(true)">Blowhole</button>
+<button onclick="checkAnswer(false)">Skin</button>
+</div>
+
+<!-- QUESTION 4 (UPDATED) -->
+<div class="question">
+<p><b>4. What do humpback whales use to catch fish?</b></p>
+<button onclick="checkAnswer(false)">Teeth hunting only</button>
+<button onclick="checkAnswer(true)">Bubble-net feeding</button>
+<button onclick="checkAnswer(false)">Flying above water</button>
+</div>
+
+<!-- QUESTION 5 -->
+<div class="question">
+<p><b>5. What do baleen whales eat?</b></p>
+<button onclick="checkAnswer(false)">Big fish only</button>
+<button onclick="checkAnswer(true)">Krill and plankton</button>
+<button onclick="checkAnswer(false)">Sea turtles</button>
+</div>
+
+<!-- HOME BUTTON -->
+<a class="home-btn" href="index.html">🏠 Back to Home Page</a>
+
+</div>
+
+</body>
+</html>
